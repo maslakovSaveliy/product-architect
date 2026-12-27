@@ -57,3 +57,7 @@ ln -s ../../.agents/skills/product-architect ~/.claude/skills/product-architect
 pnpm test                                     # node --test, no dependencies
 node scripts/scaffold.mjs --plan plan.json    # dry run
 ```
+
+## License
+
+[MIT](LICENSE)
